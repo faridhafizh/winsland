@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Winsland for Windows icon">
+  <defs>
+    <linearGradient id="tileBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c333e"/>
+      <stop offset="100%" stop-color="#11141a"/>
+    </linearGradient>
+    <linearGradient id="tileRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#56667a"/>
+      <stop offset="100%" stop-color="#2f3947"/>
+    </linearGradient>
+    <linearGradient id="pillBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#080a0e"/>
+      <stop offset="100%" stop-color="#010203"/>
+    </linearGradient>
+    <linearGradient id="pillRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#48576b"/>
+      <stop offset="100%" stop-color="#2a3442"/>
+    </linearGradient>
+    <linearGradient id="dotGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2ce886"/>
+      <stop offset="100%" stop-color="#0fc866"/>
+    </linearGradient>
+    <radialGradient id="dotGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#16d976" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#16d976" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="barGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pulseGrad" x1="312" y1="256" x2="380" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#46aeff"/>
+      <stop offset="50%" stop-color="#6376ff"/>
+      <stop offset="100%" stop-color="#965cff"/>
+    </linearGradient>
+    <clipPath id="pillClip">
+      <rect x="102" y="198" width="308" height="116" rx="58" ry="58"/>
+    </clipPath>
+  </defs>
+
+  <rect x="44" y="44" width="424" height="424" rx="108" ry="108" fill="url(#tileBg)" stroke="url(#tileRim)" stroke-width="8"/>
+  <rect x="97" y="193" width="318" height="126" rx="63" ry="63" fill="url(#pillBg)" stroke="url(#pillRim)" stroke-width="5.5"/>
+
+  <g clip-path="url(#pillClip)">
+    <circle cx="151" cy="256" r="46" fill="url(#dotGlow)"/>
+    <circle cx="151" cy="256" r="17" fill="url(#dotGrad)"/>
+
+    <circle cx="346" cy="256" r="60" fill="url(#barGlow)"/>
+    <rect x="312" y="236" width="17" height="40" rx="8.5" fill="url(#pulseGrad)"/>
+    <rect x="337.5" y="220" width="17" height="72" rx="8.5" fill="url(#pulseGrad)"/>
+    <rect x="363" y="232" width="17" height="48" rx="8.5" fill="url(#pulseGrad)"/>
+  </g>
+</svg>
